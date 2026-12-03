@@ -16,7 +16,7 @@ My R package [driftmapR](https://github.com/LystadJS/driftmapR) compares two-dim
   <img src="./assets/map-aligned.svg" width="320" alt="After alignment, all four landmarks coincide. Point e moves from (1, 1) to (1.8, 1.6).">
 </p>
 
-In the aligned maps, *e* moves **one unit**. The [runnable R example](https://github.com/LystadJS/driftmapR/blob/main/documentation/package-tour.R) includes the five starting coordinates and checks the recovered distance.
+Each grid square represents one unit. The enlarged view shows *e* moving **one unit** after alignment. The [runnable R example](https://github.com/LystadJS/driftmapR/blob/main/documentation/package-tour.R) includes the five starting coordinates and checks the recovered distance.
 
 ## Selected projects
 
