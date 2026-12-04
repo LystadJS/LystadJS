@@ -1,22 +1,23 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/masthead-small.svg">
-  <img alt="John S. Lystad — Statistics and computational social science. Four ASCII landmarks rotate and translate into alignment. A fifth point retains a one-unit displacement." src="./assets/masthead.svg" width="100%">
+  <img alt="John S. Lystad — Statistics and computational social science. Illustrative UN speech comparison using synthetic data. Four reference delegations stay fixed after alignment. Delegation E moves 1.00 map unit between sessions." src="./assets/masthead.svg" width="100%">
 </picture>
 
 I study political violence and humanitarian crises using records that are often incomplete. I also build tools for the parts of research I want to check for myself, from measuring change between statistical maps to tracing a claim about a UN debate back to the speaker’s words.
 
 [Portfolio](https://lystadjs.github.io/) · [Research](https://lystadjs.github.io/research.html) · [CV](https://lystadjs.github.io/cv.html)
 
-## When a map rotates, what actually moved?
+## Which delegation’s speeches should I reread?
 
-My R package [driftmapR](https://github.com/LystadJS/driftmapR) compares two-dimensional maps fitted at different times. In this synthetic example, the second map has been rotated and shifted. Four points serve as fixed landmarks. Line them up, and the movement of the fifth point, *e*, becomes visible.
+My work at the UN motivated me to build [driftmapR](https://github.com/LystadJS/driftmapR). Suppose I’m comparing what delegations said about humanitarian access in two sessions. I can map each delegation’s language in each session, but fitting those maps separately can rotate or shift the whole picture. I want to know which delegation moved **relative to the others** before I go back to the speeches.
 
-<p>
-  <img src="./assets/map-raw.svg" width="320" alt="Before alignment, the four landmarks form the same shape in two different positions. Point e appears inside each shape.">
-  <img src="./assets/map-aligned.svg" width="320" alt="After alignment, all four landmarks coincide. Point e moves from (1, 1) to (1.8, 1.6).">
-</p>
+The header uses the [package tour’s synthetic data](https://github.com/LystadJS/driftmapR/blob/main/documentation/package-tour.R), with A–E standing in for fictional delegations. After alignment on A–D, E moves from (1.0, 1.0) to (1.8, 1.6). These fields from [`measure_drift()`](https://github.com/LystadJS/driftmapR/blob/main/driftmapR/man/measure_drift.Rd) summarize E’s movement in the first session’s map units.
 
-Each grid square represents one unit. The enlarged view shows *e* moving **one unit** after alignment. The [runnable R example](https://github.com/LystadJS/driftmapR/blob/main/documentation/package-tour.R) includes the five starting coordinates and checks the recovered distance.
+| entity | time_from | time_to | dx | dy | distance |
+|:------ | --------: | ------: | --: | --: | -------: |
+| e | 1 | 2 | 0.80 | 0.60 | 1.00 |
+
+That one-unit displacement flags E’s two statements for a closer read. The passages themselves are where I would check what changed in the language and whether it bears on policy.
 
 ## Selected projects
 
