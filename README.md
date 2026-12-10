@@ -27,14 +27,6 @@ install.packages("driftmapR", repos = NULL, type = "source")
 library(driftmapR)
 ```
 
-To reproduce the banner example, run the package tour from a **terminal** in that same folder.
-
-```sh
-Rscript documentation/package-tour.R tour-output
-```
-
-Open `tour-output/raw-map.png` and `tour-output/aligned-map.png` side by side. Then open `tour-output/movement.csv`. In the row for delegation `e`, the horizontal change is 0.8, the vertical change is 0.6, and the straight-line distance is 1.0. The four landmarks have zero movement apart from rounding error. [Runnable example](https://github.com/LystadJS/driftmapR/blob/main/documentation/package-tour.R) · [Guide to using your own data](https://github.com/LystadJS/driftmapR/blob/main/documentation/PACKAGE_GUIDE.md)
-
 <img src="./assets/editorial-series.svg" width="100%" alt="Monthly recorded Islamic State attacks in Iraq and Syria from November 2015 to June 2021, with two Bayesian baselines over December 2017 to March 2018.">
 
 ## Violence at the End of Time · Eschatology and the Islamic State
