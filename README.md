@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/masthead-small.svg">
-  <img alt="John S. Lystad — Statistics and computational social science. Missing data and partial identification. Among 20 binary outcomes, 8 yes, 6 no, and 6 missing imply a yes share of 40–70%. Recovering two yes and two no outcomes narrows the bounds to 50–60%." src="./assets/masthead.svg" width="100%">
+  <img alt="Two synthetic maps align on four landmarks. The amber point ends one map unit from its original position." src="./assets/masthead.svg" width="100%">
 </picture>
 
 I study political violence and humanitarian crises using records that are often incomplete. I also build tools for the parts of research I want to check for myself, from measuring change between statistical maps to tracing a claim about a UN debate back to the speaker’s words.
