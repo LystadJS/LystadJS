@@ -35,7 +35,7 @@ Rscript documentation/package-tour.R tour-output
 
 Open `tour-output/raw-map.png` and `tour-output/aligned-map.png` side by side. Then open `tour-output/movement.csv`. In the row for delegation `e`, the horizontal change is 0.8, the vertical change is 0.6, and the straight-line distance is 1.0. The four landmarks have zero movement apart from rounding error. [Runnable example](https://github.com/LystadJS/driftmapR/blob/main/documentation/package-tour.R) · [Guide to using your own data](https://github.com/LystadJS/driftmapR/blob/main/documentation/PACKAGE_GUIDE.md)
 
-<img src="./assets/editorial-series.svg" width="100%" alt="Recorded monthly incidents compared with two Bayesian projections of the earlier trend. The four observed counts are 44, 53, 50, and 76.">
+<img src="./assets/editorial-series.svg" width="100%" alt="Monthly recorded Islamic State attacks in Iraq and Syria from November 2015 to June 2021, with two Bayesian baselines over December 2017 to March 2018.">
 
 ## Violence at the End of Time · Eschatology and the Islamic State
 
@@ -49,7 +49,7 @@ What happens after the Islamic State tells readers that events foretold for the 
 
 ### What the projections show
 
-The dots show the same four monthly incident counts in both panels. The blue line shows how many incidents the model would expect if the earlier trend had continued through the editorial series. The band is a 95% credible interval for that expected count. Individual monthly counts can vary more widely.
+Each dot is one month of recorded attacks in Iraq and Syria. The line follows all 68 months, from November 2015 through June 2021. The shaded window marks December 2017 through March 2018, when the study compares recorded counts with two projections of the earlier trend. The solid and dashed blue lines show the median expected counts under the 68-month and 28-month fits. Their ribbons show 95% credible intervals for those expected counts.
 
 The choice of history matters. In March 2018, the database recorded 76 incidents. The model fitted to all 68 months put the median baseline at 108. The model using the 28 months around the series put it at 65. The same observation falls below one projected baseline and above the other.
 
