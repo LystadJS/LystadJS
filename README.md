@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/globe-small.svg">
-  <img src="./assets/globe.svg" width="100%" alt="Computational statistics. A muted violet dotted globe rotates inside a graduated bearing ring.">
+  <img src="./assets/globe.svg" width="100%" alt="Computational statistics. A sleeping ASCII cat wakes and swats a slowing violet globe back into motion.">
 </picture>
 
 I study political violence and humanitarian crises. When a pattern changes in the data, I want to know whether something changed on the ground or in what people were able to record. I build statistical tools to compare observations over time, find structure in high-dimensional data, and work out what we can still learn when records are incomplete.
