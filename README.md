@@ -35,7 +35,7 @@ Rscript documentation/package-tour.R tour-output
 
 Open `tour-output/raw-map.png` and `tour-output/aligned-map.png` side by side. Then open `tour-output/movement.csv`. In the row for delegation `e`, the horizontal change is 0.8, the vertical change is 0.6, and the straight-line distance is 1.0. The four landmarks have zero movement apart from rounding error. [Runnable example](https://github.com/LystadJS/driftmapR/blob/main/documentation/package-tour.R) · [Guide to using your own data](https://github.com/LystadJS/driftmapR/blob/main/documentation/PACKAGE_GUIDE.md)
 
-<img src="./assets/editorial-series.svg" width="100%" alt="Each publication month in the eight-part al-Naba series connects to the next month of incident records, from November 2017 through March 2018.">
+<img src="./assets/editorial-series.svg" width="100%" alt="Recorded monthly incidents compared with two Bayesian projections of the earlier trend. The four observed counts are 44, 53, 50, and 76.">
 
 ## Violence at the End of Time · Eschatology and the Islamic State
 
@@ -47,9 +47,11 @@ What happens after the Islamic State tells readers that events foretold for the 
 2. **Compare months with similar histories.** For each publication month, I count incidents in the following calendar month that the Global Terrorism Database attributes solely and without uncertainty to the Islamic State in Iraq or Syria. I give more weight to comparison months with similar prior activity and timing. With only six qualifying months, it matters whether any of the other months offers a credible comparison.
 3. **Follow one editorial series over time.** Eight installments appeared between November 23, 2017, and February 22, 2018. I use an *interrupted time series* to ask how the recorded counts during the corresponding outcome period compare with the pattern projected from earlier months. Other events can change that pattern too. A difference alone cannot establish that readers acted on the newsletter.
 
-### Read the animation
+### What the projections show
 
-Follow the first line from November to December. A November editorial counts as a November publication, and December supplies its outcome count. The next three lines apply the same rule through March. Each line represents a pair of calendar months. Establishing whether a particular person read an issue or acted on it would require different evidence.
+The dots show the same four monthly incident counts in both panels. The blue line shows how many incidents the model would expect if the earlier trend had continued through the editorial series. The band is a 95% credible interval for that expected count. Individual monthly counts can vary more widely.
+
+The choice of history matters. In March 2018, the database recorded 76 incidents. The model fitted to all 68 months put the median baseline at 108. The model using the 28 months around the series put it at 65. The same observation falls below one projected baseline and above the other.
 
 [Project repository](https://github.com/LystadJS/Violence-at-the-End-of-Time)
 
