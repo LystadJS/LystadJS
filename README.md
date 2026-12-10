@@ -47,13 +47,27 @@ The choice of history matters. In March 2018, the database recorded 76 incidents
 
 [Project repository](https://github.com/LystadJS/Violence-at-the-End-of-Time)
 
+<img src="./assets/south-kivu-handover.svg" width="100%" alt="Monthly recorded civilian deaths in one-sided violence in South Kivu, January 2021 through December 2025. A dashed line marks completion of MONUSCO’s withdrawal on June 30, 2024.">
+
+## The MONUSCO withdrawal · Who protected civilians after the handover?
+
+When UN peacekeepers left South Kivu in the Democratic Republic of the Congo, who took over their patrols, and what happened to civilians afterward? I trace the handover at four sites and compare those accounts with five years of recorded violence across the province. A ceremony can tell us who received a base. To understand what that meant for nearby communities, I look for evidence of who went out on patrol and which places they reached.
+
+### How the study works
+
+MONUSCO ended its provincial operations on April 30, 2024, and completed its withdrawal on June 30. Individual facilities changed hands on their own schedules. I follow Kamanyola, Bunyakiri, Kavumu Airport, and Sange through UN reports, local reporting, and field interviews published by other researchers. The public record documents some patrols after the transfers, but leaves gaps in how often they ran and how far they reached. [Handover dates](https://github.com/LystadJS/UN-Peacekeeping/blob/main/evidence/milestones.csv) · [Public evidence register](https://github.com/LystadJS/UN-Peacekeeping/blob/main/evidence/public_records.csv)
+
+### What the timeline shows
+
+Each dot counts civilian deaths recorded that month in South Kivu in events the Uppsala Conflict Data Program classifies as *one-sided violence*, meaning an organized actor used lethal force against civilians. The dashed line marks completion of the provincial withdrawal. From July through December 2024, the recorded toll averaged **3.5 deaths per month**, compared with **7.2** in the same calendar months of 2021–2023. February 2025 then reached **56**, the highest monthly count in the series.
+
+Those figures describe a change in the recorded toll. They cannot tell us how many people would have died had the peacekeepers stayed. The study also examines ACLED reports of civilian targeting, which can capture incidents in which nobody was reported killed. [Study and reproduction instructions](https://github.com/LystadJS/UN-Peacekeeping) · [Technical appendix](https://github.com/LystadJS/UN-Peacekeeping/blob/main/appendix.qmd)
+
 ## Other research and projects
 
 I study political violence and humanitarian crises using records that are often incomplete. [Portfolio](https://lystadjs.github.io/) · [Research](https://lystadjs.github.io/research.html) · [CV](https://lystadjs.github.io/cv.html)
 
 **[UNGA81 Transcript Agent](https://github.com/LystadJS/UNGA81-Transcript-Agent)** · Compare what speakers said in UN meetings and follow a phrase back to its source passage. [Browse the meeting archive](https://lystadjs.github.io/un/transcript-agent/archive.html).
-
-**[The MONUSCO handover in South Kivu](https://github.com/LystadJS/UN-Peacekeeping)** · What protection arrangements were reported as UN peacekeepers withdrew in 2024? The study compares the public record at four sites with reports of violence around the transition.
 
 **[Trade over Aid](https://github.com/LystadJS/ToA-Analysis)** · Explore foreign assistance by country, then follow a named program from its reported disbursements to the evidence available on its results. [Read the country cases](https://github.com/LystadJS/ToA-Analysis/blob/main/docs/Evidence.md).
 
