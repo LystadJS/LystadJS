@@ -27,6 +27,26 @@ install.packages("driftmapR", repos = NULL, type = "source")
 library(driftmapR)
 ```
 
+<img src="./assets/editorial-series.svg" width="100%" alt="Monthly recorded Islamic State attacks in Iraq and Syria from November 2015 to June 2021, with two Bayesian baselines over December 2017 to March 2018.">
+
+## Violence at the End of Time · Eschatology and the Islamic State
+
+What happens after the Islamic State tells readers that events foretold for the end of time are close at hand? I study how the group wrote about the end times in its Arabic newsletter, *al-Naba*, and whether recorded violence in Iraq and Syria changed in the months that followed. The distinction I care about is timing. A writer can invoke a prophecy without suggesting that it is about to come true.
+
+### How the study works
+
+1. **Read the passage in context.** I look for passages that present a foretold event as approaching. Across 68 publication months from October 2015 through May 2021, I identified six months with such a passage. A page that text-recognition software fails to read can hide a relevant passage, so I check coverage against the original pages.
+2. **Compare months with similar histories.** For each publication month, I count incidents in the following calendar month that the Global Terrorism Database attributes solely and without uncertainty to the Islamic State in Iraq or Syria. I give more weight to comparison months with similar prior activity and timing. With only six qualifying months, it matters whether any of the other months offers a credible comparison.
+3. **Follow one editorial series over time.** Eight installments appeared between November 23, 2017, and February 22, 2018. I use an *interrupted time series* to ask how the recorded counts during the corresponding outcome period compare with the pattern projected from earlier months. Other events can change that pattern too. A difference alone cannot establish that readers acted on the newsletter.
+
+### What the projections show
+
+Each dot is one month of recorded attacks in Iraq and Syria. The line follows all 68 months, from November 2015 through June 2021. The shaded window marks December 2017 through March 2018, when the study compares recorded counts with two projections of the earlier trend. The solid and dashed blue lines show the median expected counts under the 68-month and 28-month fits. Their ribbons show 95% credible intervals for those expected counts.
+
+The choice of history matters. In March 2018, the database recorded 76 incidents. The model fitted to all 68 months put the median baseline at 108. The model using the 28 months around the series put it at 65. The same observation falls below one projected baseline and above the other.
+
+[Project repository](https://github.com/LystadJS/Violence-at-the-End-of-Time)
+
 ## Other research and projects
 
 I study political violence and humanitarian crises using records that are often incomplete. [Portfolio](https://lystadjs.github.io/) · [Research](https://lystadjs.github.io/research.html) · [CV](https://lystadjs.github.io/cv.html)

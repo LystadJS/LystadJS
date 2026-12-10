@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 315" role="img" aria-labelledby="title description">
+<title id="title">Monthly recorded Islamic State attacks in Iraq and Syria</title>
+<desc id="description">68 monthly counts, November 2015 to June 2021. Two Bayesian baselines and their uncertainty intervals cover December 2017 to March 2018.</desc>
+<style>svg{color:#20272a;font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif}text{fill:currentColor}.grid{stroke:currentColor;opacity:.16}.obs{fill:none;stroke:currentColor;stroke-width:2.1}.full{color:#23414E}.local{color:#4A6872}.median{fill:none;stroke:currentColor;stroke-width:2.5}.dash{stroke-dasharray:4 3}.band{fill:currentColor;opacity:.18}.reveal{animation:draw 11s linear infinite;transform-origin:50px 0}@keyframes draw{0%{transform:scaleX(.018)}75%,100%{transform:scaleX(1)}}@media(prefers-color-scheme:dark){svg{color:#e6e9e9}.full{color:#9fc0ca}.local{color:#cfdbdc}}@media(prefers-reduced-motion:reduce){.reveal{animation:none}}
+svg{color:#354956}.obs{stroke:#358683;stroke-width:1.9}.point{fill:#358683}.episode{color:#ae7529}.full{color:#405f75}.local{color:#698395}.grid{stroke:#698395;opacity:.18;stroke-dasharray:2 5}.band{opacity:.20}.reveal{animation-duration:9s;animation-timing-function:ease-in-out}
+@media(prefers-color-scheme:dark){svg{color:#c9d6dd}.obs{stroke:#67c7c0}.point{fill:#67c7c0}.episode{color:#efba64}.full{color:#c2d3df}.local{color:#8da5bb}}
+</style>
+<defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M 30 0 H0 V30" fill="none" stroke="#8294a5" stroke-width="1"/><circle r="1.6" fill="#8294a5"/></pattern><radialGradient id="fade"><stop offset=".36" stop-color="white" stop-opacity=".52"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient><mask id="edge"><ellipse cx="50%" cy="50%" rx="50%" ry="50%" fill="url(#fade)"/></mask></defs>
+<defs><clipPath id="plot"><rect class="reveal" x="50" y="68" width="714" height="174"/></clipPath></defs>
+<rect width="100%" height="100%" fill="url(#grid)" mask="url(#edge)"/>
+<text x="30" y="31" font-size="24" font-weight="650">Monthly recorded Islamic State attacks</text>
+<text x="30" y="55" font-size="15">Iraq and Syria · November 2015–June 2021</text>
+<rect x="310.6268656716418" y="76" width="42.38805970149252" height="161" class="episode" fill="currentColor" opacity=".08"/><circle class="episode" cx="358" cy="85" r="3.3" fill="currentColor"/><text x="367" y="89" font-size="13">Editorial outcome window</text>
+<path class="grid" d="M49 237.0 H762"/><text x="42" y="241.0" text-anchor="end" font-size="13">0</text>
+<path class="grid" d="M49 197.0 H762"/><text x="42" y="201.0" text-anchor="end" font-size="13">50</text>
+<path class="grid" d="M49 157.0 H762"/><text x="42" y="161.0" text-anchor="end" font-size="13">100</text>
+<path class="grid" d="M49 117.0 H762"/><text x="42" y="121.0" text-anchor="end" font-size="13">150</text>
+<path class="grid" d="M49 77.0 H762"/><text x="42" y="81.0" text-anchor="end" font-size="13">200</text>
+<text x="72.19402985074626" y="259" text-anchor="middle" font-size="14">2016</text>
+<text x="199.3582089552239" y="259" text-anchor="middle" font-size="14">2017</text>
+<text x="326.5223880597015" y="259" text-anchor="middle" font-size="14">2018</text>
+<text x="453.6865671641791" y="259" text-anchor="middle" font-size="14">2019</text>
+<text x="580.8507462686567" y="259" text-anchor="middle" font-size="14">2020</text>
+<text x="708.0149253731344" y="259" text-anchor="middle" font-size="14">2021</text>
+<g clip-path="url(#plot)">
+<path class="full band" d="M315.93,118.41 L326.52,116.70 L337.12,126.52 L347.72,112.79 L347.72,176.27 L337.12,180.99 L326.52,173.62 L315.93,172.26 Z"/>
+<path class="local band" d="M315.93,151.39 L326.52,153.33 L337.12,163.25 L347.72,157.11 L347.72,202.78 L337.12,202.84 L326.52,195.27 L315.93,191.03 Z"/>
+<path class="full median" d="M315.93,149.56 L326.52,149.77 L337.12,158.46 L347.72,150.26"/>
+<path class="local median dash" d="M315.93,174.74 L326.52,178.47 L337.12,187.33 L347.72,185.31"/>
+<path class="obs" d="M51.00,169.80 L61.60,164.20 L72.19,156.20 L82.79,141.00 L93.39,163.40 L103.99,151.40 L114.58,129.00 L125.18,133.00 L135.78,186.60 L146.37,189.80 L156.97,89.00 L167.57,157.80 L178.16,138.60 L188.76,121.80 L199.36,97.80 L209.96,123.40 L220.55,155.40 L231.15,158.60 L241.75,104.20 L252.34,115.40 L262.94,135.40 L273.54,154.60 L284.13,181.80 L294.73,177.80 L305.33,193.00 L315.93,201.80 L326.52,194.60 L337.12,197.00 L347.72,176.20 L358.31,200.20 L368.91,174.60 L379.51,179.40 L390.10,183.40 L400.70,181.80 L411.30,193.80 L421.90,178.60 L432.49,197.80 L443.09,217.80 L453.69,208.20 L464.28,193.80 L474.88,217.80 L485.48,213.00 L496.07,180.20 L506.67,206.60 L517.27,204.20 L527.87,216.20 L538.46,219.40 L549.06,217.80 L559.66,221.00 L570.25,207.40 L580.85,220.20 L591.45,221.00 L602.04,221.80 L612.64,196.20 L623.24,171.40 L633.84,227.40 L644.43,227.40 L655.03,213.00 L665.63,219.40 L676.22,215.40 L686.82,201.80 L697.42,209.00 L708.01,212.20 L718.61,214.60 L729.21,215.40 L739.81,201.00 L750.40,198.60 L761.00,205.80"/>
+<circle class="point" cx="51.00" cy="169.80" r="2.4"/>
+<circle class="point" cx="61.60" cy="164.20" r="2.4"/>
+<circle class="point" cx="72.19" cy="156.20" r="2.4"/>
+<circle class="point" cx="82.79" cy="141.00" r="2.4"/>
+<circle class="point" cx="93.39" cy="163.40" r="2.4"/>
+<circle class="point" cx="103.99" cy="151.40" r="2.4"/>
+<circle class="point" cx="114.58" cy="129.00" r="2.4"/>
+<circle class="point" cx="125.18" cy="133.00" r="2.4"/>
+<circle class="point" cx="135.78" cy="186.60" r="2.4"/>
+<circle class="point" cx="146.37" cy="189.80" r="2.4"/>
+<circle class="point" cx="156.97" cy="89.00" r="2.4"/>
+<circle class="point" cx="167.57" cy="157.80" r="2.4"/>
+<circle class="point" cx="178.16" cy="138.60" r="2.4"/>
+<circle class="point" cx="188.76" cy="121.80" r="2.4"/>
+<circle class="point" cx="199.36" cy="97.80" r="2.4"/>
+<circle class="point" cx="209.96" cy="123.40" r="2.4"/>
+<circle class="point" cx="220.55" cy="155.40" r="2.4"/>
+<circle class="point" cx="231.15" cy="158.60" r="2.4"/>
+<circle class="point" cx="241.75" cy="104.20" r="2.4"/>
+<circle class="point" cx="252.34" cy="115.40" r="2.4"/>
+<circle class="point" cx="262.94" cy="135.40" r="2.4"/>
+<circle class="point" cx="273.54" cy="154.60" r="2.4"/>
+<circle class="point" cx="284.13" cy="181.80" r="2.4"/>
+<circle class="point" cx="294.73" cy="177.80" r="2.4"/>
+<circle class="point" cx="305.33" cy="193.00" r="2.4"/>
+<g class="episode"><circle cx="315.93" cy="201.80" r="6" fill="currentColor" opacity=".16"/><circle cx="315.93" cy="201.80" r="3.1" fill="currentColor"/></g>
+<g class="episode"><circle cx="326.52" cy="194.60" r="6" fill="currentColor" opacity=".16"/><circle cx="326.52" cy="194.60" r="3.1" fill="currentColor"/></g>
+<g class="episode"><circle cx="337.12" cy="197.00" r="6" fill="currentColor" opacity=".16"/><circle cx="337.12" cy="197.00" r="3.1" fill="currentColor"/></g>
+<g class="episode"><circle cx="347.72" cy="176.20" r="6" fill="currentColor" opacity=".16"/><circle cx="347.72" cy="176.20" r="3.1" fill="currentColor"/></g>
+<circle class="point" cx="358.31" cy="200.20" r="2.4"/>
+<circle class="point" cx="368.91" cy="174.60" r="2.4"/>
+<circle class="point" cx="379.51" cy="179.40" r="2.4"/>
+<circle class="point" cx="390.10" cy="183.40" r="2.4"/>
+<circle class="point" cx="400.70" cy="181.80" r="2.4"/>
+<circle class="point" cx="411.30" cy="193.80" r="2.4"/>
+<circle class="point" cx="421.90" cy="178.60" r="2.4"/>
+<circle class="point" cx="432.49" cy="197.80" r="2.4"/>
+<circle class="point" cx="443.09" cy="217.80" r="2.4"/>
+<circle class="point" cx="453.69" cy="208.20" r="2.4"/>
+<circle class="point" cx="464.28" cy="193.80" r="2.4"/>
+<circle class="point" cx="474.88" cy="217.80" r="2.4"/>
+<circle class="point" cx="485.48" cy="213.00" r="2.4"/>
+<circle class="point" cx="496.07" cy="180.20" r="2.4"/>
+<circle class="point" cx="506.67" cy="206.60" r="2.4"/>
+<circle class="point" cx="517.27" cy="204.20" r="2.4"/>
+<circle class="point" cx="527.87" cy="216.20" r="2.4"/>
+<circle class="point" cx="538.46" cy="219.40" r="2.4"/>
+<circle class="point" cx="549.06" cy="217.80" r="2.4"/>
+<circle class="point" cx="559.66" cy="221.00" r="2.4"/>
+<circle class="point" cx="570.25" cy="207.40" r="2.4"/>
+<circle class="point" cx="580.85" cy="220.20" r="2.4"/>
+<circle class="point" cx="591.45" cy="221.00" r="2.4"/>
+<circle class="point" cx="602.04" cy="221.80" r="2.4"/>
+<circle class="point" cx="612.64" cy="196.20" r="2.4"/>
+<circle class="point" cx="623.24" cy="171.40" r="2.4"/>
+<circle class="point" cx="633.84" cy="227.40" r="2.4"/>
+<circle class="point" cx="644.43" cy="227.40" r="2.4"/>
+<circle class="point" cx="655.03" cy="213.00" r="2.4"/>
+<circle class="point" cx="665.63" cy="219.40" r="2.4"/>
+<circle class="point" cx="676.22" cy="215.40" r="2.4"/>
+<circle class="point" cx="686.82" cy="201.80" r="2.4"/>
+<circle class="point" cx="697.42" cy="209.00" r="2.4"/>
+<circle class="point" cx="708.01" cy="212.20" r="2.4"/>
+<circle class="point" cx="718.61" cy="214.60" r="2.4"/>
+<circle class="point" cx="729.21" cy="215.40" r="2.4"/>
+<circle class="point" cx="739.81" cy="201.00" r="2.4"/>
+<circle class="point" cx="750.40" cy="198.60" r="2.4"/>
+<circle class="point" cx="761.00" cy="205.80" r="2.4"/>
+</g><g font-size="14"><path class="obs" d="M32 288h23"/><text x="61" y="293">Recorded</text><path class="full median" d="M171 288h23"/><text x="200" y="293">68-month fit</text><path class="local median dash" d="M338 288h23"/><text x="367" y="293">28-month fit</text><rect class="full band" x="505" y="281" width="22" height="13"/><text x="534" y="293">95% interval for expected count</text></g></svg>
