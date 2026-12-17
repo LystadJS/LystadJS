@@ -3,11 +3,11 @@
   <img src="./assets/globe.svg" width="100%" alt="Lystad, J.S. — Statistics · Computational Methods · Social Science. Illustrative red hotspots pulse on a rotating globe.">
 </picture>
 
-I study political violence and humanitarian crises. When reports of violence decline, are people safer, or has it become harder to document what happened?
+When reports of violence drop, are people safer, or has it become harder to find out what’s happening?
 
-I build tools in R to explore questions like this. I’m especially interested in finding patterns in complex data and figuring out how much we can learn when parts of the record are missing.
+That question drives my research on political violence and humanitarian crises. I build tools in R to look for patterns in incomplete records and test how much my conclusions depend on what’s missing.
 
-[Portfolio](https://lystadjs.github.io/) · [Research](https://lystadjs.github.io/research.html) · [CV](https://lystadjs.github.io/cv.html)
+[![Portfolio](./assets/link-portfolio.svg)](https://lystadjs.github.io/) &nbsp; [![Research](./assets/link-research.svg)](https://lystadjs.github.io/research.html) &nbsp; [![CV](./assets/link-cv.svg)](https://lystadjs.github.io/cv.html)
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/masthead-small.svg">
