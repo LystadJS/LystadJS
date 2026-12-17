@@ -3,11 +3,15 @@
   <img src="./assets/globe.svg" width="100%" alt="Lystad, J.S. — Statistics · Computational Methods · Social Science. Illustrative red hotspots pulse on a rotating globe.">
 </picture>
 
-I study political violence and humanitarian crises. When reports of violence decline, are people safer, or has it become harder to document what happened?
+When governments and armed groups commit atrocities, what evidence do they leave behind? What do they try to hide?
 
-I build tools in R to explore questions like this. I’m especially interested in finding patterns in complex data and figuring out how much we can learn when parts of the record are missing.
+I investigate political violence and humanitarian crises. I use statistics to challenge official accounts, trace patterns across attacks, and estimate how much violence may go unreported.
 
-[Portfolio](https://lystadjs.github.io/) · [Research](https://lystadjs.github.io/research.html) · [CV](https://lystadjs.github.io/cv.html)
+<p align="center">
+  <a href="https://lystadjs.github.io/"><img src="./assets/link-portfolio.svg" alt="Portfolio"></a>&nbsp;&nbsp;
+  <a href="https://lystadjs.github.io/research.html"><img src="./assets/link-research.svg" alt="Research"></a>&nbsp;&nbsp;
+  <a href="https://lystadjs.github.io/cv.html"><img src="./assets/link-cv.svg" alt="CV"></a>
+</p>
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/masthead-small.svg">
