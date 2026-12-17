@@ -73,11 +73,3 @@ MONUSCO ended its provincial operations on April 30, 2024, and completed its wit
 Each dot counts civilian deaths recorded that month in South Kivu in events the Uppsala Conflict Data Program classifies as *one-sided violence*, meaning an organized actor used lethal force against civilians. The dashed line marks completion of the provincial withdrawal. From July through December 2024, the recorded toll averaged **3.5 deaths per month**, compared with **7.2** in the same calendar months of 2021–2023. February 2025 then reached **56**, the highest monthly count in the series.
 
 Those figures describe a change in the recorded toll. They cannot tell us how many people would have died had the peacekeepers stayed. The study also examines ACLED reports of civilian targeting, which can capture incidents in which nobody was reported killed. [Study and reproduction instructions](https://github.com/LystadJS/UN-Peacekeeping) · [Technical appendix](https://github.com/LystadJS/UN-Peacekeeping/blob/main/appendix.qmd)
-
-## Other research and projects
-
-**[UNGA81 Transcript Agent](https://github.com/LystadJS/UNGA81-Transcript-Agent)** · Compare what speakers said in UN meetings and follow a phrase back to its source passage. [Browse the meeting archive](https://lystadjs.github.io/un/transcript-agent/archive.html).
-
-**[Trade over Aid](https://github.com/LystadJS/ToA-Analysis)** · Explore foreign assistance by country, then follow a named program from its reported disbursements to the evidence available on its results. [Read the country cases](https://github.com/LystadJS/ToA-Analysis/blob/main/docs/Evidence.md).
-
-**[undepRcate](https://github.com/LystadJS/undepRcate)** · Practice an R operation on fresh datasets. A local Shiny app checks each answer against the visible data and two hidden examples, then keeps a record of what to revisit.
