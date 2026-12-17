@@ -1,9 +1,11 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/globe-small.svg">
-  <img src="./assets/globe.svg" width="100%" alt="Computational statistics. A muted violet dotted globe rotates inside a graduated bearing ring.">
+  <img src="./assets/globe.svg" width="100%" alt="Computational statistics. A teal globe rotates slowly beside @LystadJS.">
 </picture>
 
-I study political violence and humanitarian crises. When a pattern changes in the data, I want to know whether something changed on the ground or in what people were able to record. I build statistical tools to compare observations over time, find structure in high-dimensional data, and work out what we can still learn when records are incomplete.
+I study political violence and humanitarian crises. When reports of violence decline, are people safer, or has it become harder to document what happened?
+
+I build tools in R to explore questions like this. I’m especially interested in finding patterns in complex data and figuring out how much we can learn when parts of the record are missing.
 
 [Portfolio](https://lystadjs.github.io/) · [Research](https://lystadjs.github.io/research.html) · [CV](https://lystadjs.github.io/cv.html)
 
