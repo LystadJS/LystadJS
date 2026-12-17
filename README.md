@@ -7,6 +7,8 @@ When governments and armed groups commit atrocities, what evidence do they leave
 
 I investigate political violence and humanitarian crises. I use statistics to challenge official accounts, trace patterns across attacks, and estimate how much violence may go unreported.
 
+I develop computational methods for discovering latent structures, recovering information from incomplete evidence, and quantifying uncertainty in complex investigative environments, with applications to political violence, counterterrorism, and international human rights investigations.
+
 <p align="center">
   <a href="https://lystadjs.github.io/"><img src="./assets/link-portfolio.svg" alt="Portfolio"></a>&nbsp;&nbsp;
   <a href="https://lystadjs.github.io/research.html"><img src="./assets/link-research.svg" alt="Research"></a>&nbsp;&nbsp;
