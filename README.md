@@ -13,12 +13,12 @@ I investigate political violence and humanitarian crises. I use statistics to ch
   <a href="https://lystadjs.github.io/cv.html"><img src="./assets/link-cv.svg" alt="CV"></a>
 </p>
 
+## driftmapR · What moved between two maps?
+
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/masthead-small.svg">
   <img alt="Two synthetic maps align on four landmarks. The amber point ends one map unit from its original position." src="./assets/masthead.svg" width="100%">
 </picture>
-
-## driftmapR · What moved between two maps?
 
 My work at the UN motivated me to build [driftmapR](https://github.com/LystadJS/driftmapR), an R package for comparing statistical maps over time. Suppose I want to know which delegations changed how they spoke about humanitarian access between two sessions. I could make a map for each session, placing delegations with similar language close together. The difficulty is that the second map can come out sideways or upside down even if every delegation says exactly the same thing. Putting the maps side by side can make every delegation look as though it moved.
 
@@ -42,9 +42,9 @@ install.packages("driftmapR", repos = NULL, type = "source")
 library(driftmapR)
 ```
 
-<img src="./assets/editorial-series.svg" width="100%" alt="Monthly recorded Islamic State attacks in Iraq and Syria from November 2015 to June 2021, with two Bayesian baselines over December 2017 to March 2018.">
-
 ## Violence at the End of Time · Eschatology and the Islamic State
+
+<img src="./assets/editorial-series.svg" width="100%" alt="Monthly recorded Islamic State attacks in Iraq and Syria from November 2015 to June 2021, with two Bayesian baselines over December 2017 to March 2018.">
 
 What happens after the Islamic State tells readers that events foretold for the end of time are close at hand? I study how the group wrote about the end times in its Arabic newsletter, *al-Naba*, and whether recorded violence in Iraq and Syria changed in the months that followed. The distinction I care about is timing. A writer can invoke a prophecy without suggesting that it is about to come true.
 
@@ -62,9 +62,9 @@ The choice of history matters. In March 2018, the database recorded 76 incidents
 
 [Project repository](https://github.com/LystadJS/Violence-at-the-End-of-Time)
 
-<img src="./assets/south-kivu-handover.svg" width="100%" alt="Monthly recorded civilian deaths in one-sided violence in South Kivu, January 2021 through December 2025. A dashed line marks completion of MONUSCO’s withdrawal on June 30, 2024.">
-
 ## The MONUSCO withdrawal · Who protected civilians after the handover?
+
+<img src="./assets/south-kivu-handover.svg" width="100%" alt="Monthly recorded civilian deaths in one-sided violence in South Kivu, January 2021 through December 2025. A dashed line marks completion of MONUSCO’s withdrawal on June 30, 2024.">
 
 When UN peacekeepers left South Kivu in the Democratic Republic of the Congo, who took over their patrols, and what happened to civilians afterward? I trace the handover at four sites and compare those accounts with five years of recorded violence across the province. A ceremony can tell us who received a base. To understand what that meant for nearby communities, I look for evidence of who went out on patrol and which places they reached.
 
