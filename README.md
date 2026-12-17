@@ -1,4 +1,15 @@
 <picture>
+  <source media="(max-width: 600px)" srcset="./assets/globe-small.svg">
+  <img src="./assets/globe.svg" width="100%" alt="Lystad, J.S. — Statistics · Computational Methods · Social Science. Illustrative red hotspots pulse on a rotating globe.">
+</picture>
+
+I study political violence and humanitarian crises. When reports of violence decline, are people safer, or has it become harder to document what happened?
+
+I build tools in R to explore questions like this. I’m especially interested in finding patterns in complex data and figuring out how much we can learn when parts of the record are missing.
+
+[Portfolio](https://lystadjs.github.io/) · [Research](https://lystadjs.github.io/research.html) · [CV](https://lystadjs.github.io/cv.html)
+
+<picture>
   <source media="(max-width: 600px)" srcset="./assets/masthead-small.svg">
   <img alt="Two synthetic maps align on four landmarks. The amber point ends one map unit from its original position." src="./assets/masthead.svg" width="100%">
 </picture>
@@ -64,8 +75,6 @@ Each dot counts civilian deaths recorded that month in South Kivu in events the 
 Those figures describe a change in the recorded toll. They cannot tell us how many people would have died had the peacekeepers stayed. The study also examines ACLED reports of civilian targeting, which can capture incidents in which nobody was reported killed. [Study and reproduction instructions](https://github.com/LystadJS/UN-Peacekeeping) · [Technical appendix](https://github.com/LystadJS/UN-Peacekeeping/blob/main/appendix.qmd)
 
 ## Other research and projects
-
-I study political violence and humanitarian crises using records that are often incomplete. [Portfolio](https://lystadjs.github.io/) · [Research](https://lystadjs.github.io/research.html) · [CV](https://lystadjs.github.io/cv.html)
 
 **[UNGA81 Transcript Agent](https://github.com/LystadJS/UNGA81-Transcript-Agent)** · Compare what speakers said in UN meetings and follow a phrase back to its source passage. [Browse the meeting archive](https://lystadjs.github.io/un/transcript-agent/archive.html).
 
