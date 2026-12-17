@@ -13,7 +13,7 @@ I investigate political violence and humanitarian crises. I use statistics to ch
   <a href="https://lystadjs.github.io/cv.html"><img src="./assets/link-cv.svg" alt="CV"></a>
 </p>
 
-## driftmapR · What moved between two maps?
+## driftmapR
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/masthead-small.svg">
@@ -42,7 +42,7 @@ install.packages("driftmapR", repos = NULL, type = "source")
 library(driftmapR)
 ```
 
-## Violence at the End of Time · Eschatology and the Islamic State
+## Eschatology and the Islamic State
 
 <img src="./assets/editorial-series.svg" width="100%" alt="Monthly recorded Islamic State attacks in Iraq and Syria from November 2015 to June 2021, with two Bayesian baselines over December 2017 to March 2018.">
 
