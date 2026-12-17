@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/globe-small.svg">
-  <img src="./assets/globe.svg" width="100%" alt="Computational statistics. Illustrative red hotspots pulse on a slowly rotating teal globe beside @LystadJS.">
+  <img src="./assets/globe.svg" width="100%" alt="Lystad, J.S. — Statistics · Computational Methods · Social Science. Illustrative red hotspots pulse on a rotating globe.">
 </picture>
 
 I study political violence and humanitarian crises. When reports of violence decline, are people safer, or has it become harder to document what happened?
